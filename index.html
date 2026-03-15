@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Interview Practice</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Job Interview Practice</h1>
+
+      <div class="job-title-section">
+        <label for="jobTitle">Job Title</label>
+        <input
+          type="text"
+          id="jobTitle"
+          placeholder="e.g. Software Developer"
+        />
+      </div>
+
+      <div id="conversation" class="conversation-box">
+        <!-- Messages will appear here -->
+      </div>
+
+      <div class="input-section">
+        <input
+          type="text"
+          id="userInput"
+          placeholder="Type your response here..."
+        />
+        <button type="button" id="submitBtn" onclick="sendMessage()">
+          Send
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
